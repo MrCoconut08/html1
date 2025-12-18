@@ -1,0 +1,67 @@
+body{
+    background-image: url("./forras/images/bg.jpg");
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+#container{
+    width: 900px;
+    margin: auto;
+    box-shadow: 15px black;
+}
+
+#banner{
+    background-image: url("./forras/images/thegiant_banner.jpg");
+    background-position: justify;
+    height: 400px;
+    box-shadow: 2px 2px 2px 2px 15px black;
+}
+
+h1{
+    width: 300px;
+    padding: 5px;
+    text-align: center;
+    font-variant: uppercase;
+    background-color: rgb(170, 184, 193);
+    text-transform: uppercase;
+    border-radius: 0px 20px 0px 0px;
+    text-align: bottom;
+}
+
+h2{
+    width: 300px;
+    padding: 5px;
+    text-align: center;
+    background-color: rgb(255, 255, 255 , 0.95);
+    font-variant: small-caps;
+    border-radius: 0px 0px 20px 0px;
+}
+#content{
+    padding: 10px;
+    background-color: rgb(170, 184, 193);
+}
+.legjobb{
+    list-style-image: url("./forras/images/robot.png");
+}
+img{
+    width: 200px;
+    float: left;
+    border: 1px black solid;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+li{
+    height: 25px;
+}
+table{
+    width: 450px;
+    float: center;
+    margin-bottom: 20px;
+    border: 1px black solid;
+}
+
+s
+p{
+    text-align: justify;
+    text-indent: 10px;
+}
